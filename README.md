@@ -75,9 +75,21 @@ Run tests using Brave on Windows:
 python -m pytest --browser=brave
 ```
 
+## Continuous Integration
+
+GitHub Actions automatically executes the Selenium test suite
+on pushes and pull requests using headless Chrome on Linux.
+
+Failure screenshots are uploaded as workflow artifacts
+for troubleshooting.
+
+The workflow can also be triggered manually.
+
 ## Test Results
 
-17 automated test cases successfully verified locally.
+- 17 automated UI test cases
+- Verified locally on Windows
+- Verified in GitHub Actions on Linux
 
 ## Application Under Test
 
